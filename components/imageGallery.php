@@ -86,7 +86,7 @@ if ($spacing === '') {
 
 $lazyLoad = $component->getAttribute('lazy-load') === 'true';
 
-$galleryID = 'ipimgglr' . substr(base_convert(md5(uniqid()), 16, 36), 0, 6);
+$galleryID = 'ipimgglr' . base_convert(substr(md5(uniqid()), 0, 6), 16, 36);
 $containerAttributes = '';
 
 if ($onClick === 'fullscreen') {
